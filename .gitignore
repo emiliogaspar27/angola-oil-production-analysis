@@ -1,0 +1,21 @@
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Ficheiros temporários
+*.tmp
+*.temp
+*.log
+
+# Backups
+*.bak
+*.old
+*~
+
+# Ficheiros temporários do Office
+~$*
+
+# Ficheiros temporários do Power BI
+*.pbix.autosave
