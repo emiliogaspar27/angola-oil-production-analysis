@@ -110,7 +110,6 @@ angola-oil-production-analysis/
 │   └── angola_oil_production_dashboard_public.pbix
 ├── imagens/
 │   └── dashboard-preview.png
-├── docs/
 └── .gitignore
 ```
 
