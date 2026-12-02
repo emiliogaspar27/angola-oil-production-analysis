@@ -88,7 +88,7 @@ O dashboard apresenta:
 
 ## Pré-visualização
 
-![Dashboard de Análise da Produção Petrolífera](images/dashboard-preview.png)
+![Dashboard de Análise da Produção Petrolífera](imagens/dashboard-preview.png)
 
 ## Considerações Metodológicas
 
@@ -108,7 +108,7 @@ angola-oil-production-analysis/
 │   └── eia_angola_oil_production.xlsx
 ├── power-bi/
 │   └── angola_oil_production_dashboard_public.pbix
-├── images/
+├── imagens/
 │   └── dashboard-preview.png
 ├── docs/
 └── .gitignore
